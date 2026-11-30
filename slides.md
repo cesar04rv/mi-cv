@@ -3,7 +3,7 @@
 
 ---
 
-##Perfil profesional
+## Perfil profesional
 Técnico en Sistemas Microinformáticos y redes (SMR), técnico titulado en Desarrollo de Aplicaciones Multiplataforma (DAM) y estudiante de Administración de Sistemas Informáticos en Red (ASIR).
 
 ---
