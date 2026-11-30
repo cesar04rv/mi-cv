@@ -6,6 +6,7 @@ Técnico en Sistemas Microinformáticos y redes (SMR), técnico titulado en Desa
 
 ## Formación
 - **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)** — Titulado.
+- **CFGM Sistemas Microinformáticos y redes (SMR)** — Titulado.
 - **CFGS Administración de Sistemas Informáticos en Red (ASIR)** — Actualmente cursando 1.º.
 
 ## Experiencia práctica
