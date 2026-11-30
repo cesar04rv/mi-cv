@@ -2,7 +2,10 @@
 **Desarrollador de aplicaciones | Técnico en formación en sistemas informáticos**
 
 ## Perfil profesional
-Técnico en Sistemas Microinformáticos y redes (SMR), técnico titulado en Desarrollo de Aplicaciones Multiplataforma (DAM) y estudiante de Administración de Sistemas Informáticos en Red (ASIR). Cuento con conocimientos en desarrollo de aplicaciones, administración de sistemas, redes, virtualización y bases de datos, así como experiencia práctica en montaje de equipos e infraestructura de comunicaciones. Interesado en seguir desarrollando mis habilidades técnicas y adquirir experiencia profesional en el sector informático.
+Técnico en Sistemas Microinformáticos y redes (SMR), técnico titulado en Desarrollo de Aplicaciones Multiplataforma (DAM) y estudiante de Administración de Sistemas Informáticos en Red (ASIR). 
+
+## Perfil profesional
+Cuento con conocimientos en desarrollo de aplicaciones, administración de sistemas, redes, virtualización y bases de datos, así como experiencia práctica en montaje de equipos e infraestructura de comunicaciones. Interesado en seguir desarrollando mis habilidades técnicas y adquirir experiencia profesional en el sector informático.
 
 ## Formación
 - **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)** — Titulado.
