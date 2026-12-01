@@ -23,14 +23,33 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - Montaje y organización de armarios de comunicaciones.
 - Montaje, conexión y configuración de equipos informáticos.
 
-
 ---
 
 ## Conocimientos técnicos
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,php,mysql,html,css,js,linux,git,github"
-     alt="Tecnologías"
-     style="height:80px;">
+### Lenguajes
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,php,mysql" style="height:65px;">
+
+### Desarrollo web
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,wordpress" style="height:65px;">
+
+### Bases de datos y servicios
+<img src="https://skillicons.dev/icons?i=mysql,firebase" style="height:65px;">
+
+### Servidores web
+<img src="https://skillicons.dev/icons?i=apache,nginx" style="height:65px;">
+
+### Sistemas, scripting y virtualización
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,virtualbox,docker" style="height:65px;">
+
+### Cloud
+<img src="https://skillicons.dev/icons?i=aws" style="height:65px;">
+
+### Redes
+- Cableado estructurado y crimpado.
+- Montaje de armarios de comunicaciones.
+- Configuración de equipos.
+
 ---
 
 ## Proyectos personales
