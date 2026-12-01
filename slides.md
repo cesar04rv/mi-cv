@@ -60,3 +60,11 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - Resolución de problemas.
 - Organización y responsabilidad.
 - Trabajo en equipo.
+
+---
+
+## Otros datos
+- Carnet de conducir B.
+
+## Contacto
+- Email: cesar2004rv@gmail.com
