@@ -56,8 +56,8 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - Configuración de equipos.
   
 <div style="display:flex; justify-content:center; gap:25px; margin-top:20px;">
-    <img src="1.jpeg" style="width:42%; height:220px; object-fit:contain;">
-    <img src="2.jpeg" style="width:42%; height:220px; object-fit:contain;">
+    <img src="1.JPEG" style="width:42%; height:220px; object-fit:contain;">
+    <img src="2.JPEG" style="width:42%; height:220px; object-fit:contain;">
 </div>
 
 ---
