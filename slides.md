@@ -26,7 +26,6 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 ---
 
 ## Conocimientos técnicos
-
 ### Lenguajes
 <img src="https://skillicons.dev/icons?i=java,kotlin,python,php,mysql" style="height:65px;">
 
@@ -36,14 +35,20 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 ### Bases de datos y servicios
 <img src="https://skillicons.dev/icons?i=mysql,firebase" style="height:65px;">
 
+---
+
 ### Servidores web
-<img src="https://skillicons.dev/icons?i=apache,nginx" style="height:65px;">
+<img src="https://skillicons.dev/icons?i=nginx" style="height:65px;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="65">
 
 ### Sistemas, scripting y virtualización
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,virtualbox,docker" style="height:65px;">
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker" style="height:65px;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/virtualbox/virtualbox-original.svg" height="65">
 
 ### Cloud
 <img src="https://skillicons.dev/icons?i=aws" style="height:65px;">
+
+---
 
 ### Redes
 - Cableado estructurado y crimpado.
