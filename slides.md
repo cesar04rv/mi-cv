@@ -44,8 +44,9 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 ### Sistemas, scripting y virtualización
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker" style="height:65px;">
 <img src="https://cdn.simpleicons.org/virtualbox" height="65" alt="VirtualBox">
+
 ### Cloud
-<img src="https://skillicons.dev/icons?i=aws" style="height:65px;">
+ <img src="https://skillicons.dev/icons?i=aws" style="height:65px;">
 
 ---
 
