@@ -55,11 +55,10 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - Montaje de armarios de comunicaciones.
 - Configuración de equipos.
   
-<div style="display:flex; justify-content:center; gap:25px; margin-top:20px;">
-    <img src="1.JPEG" style="width:42%; height:220px; object-fit:contain;">
-    <img src="2.JPEG" style="width:42%; height:220px; object-fit:contain;">
+<div style="display:flex; justify-content:center; align-items:center; gap:20px; margin-top:20px;">
+    <img src="1.JPEG" style="width:48%; height:280px; object-fit:contain;">
+    <img src="2.JPEG" style="width:48%; height:280px; object-fit:contain;">
 </div>
-
 ---
 
 ## Proyectos personales
