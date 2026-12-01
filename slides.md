@@ -28,8 +28,9 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 
 ## Conocimientos técnicos
 
-https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Dark.svg
-https://github.com/tandpfun/skill-icons/blob/main/icons/HTML.svg
+<img src="https://skillicons.dev/icons?i=java,kotlin,php,mysql,html,css,js,linux,git,github"
+     alt="Tecnologías"
+     style="height:80px;">
 ---
 
 ## Proyectos personales
