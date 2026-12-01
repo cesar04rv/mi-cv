@@ -65,11 +65,10 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 ## Proyectos personales
 
 ### Alacartabar — Aplicación de gestión para restaurantes
-- Desarrollo de una aplicación Android para la gestión de comandas, platos, empleados y contabilidad.
-- Implementación de autenticación de usuarios y almacenamiento de datos en Firebase.
-- Gestión de pedidos, mesas y productos mediante una interfaz intuitiva.
-- Desarrollo de una carta digital accesible mediante código QR.
 
+<div style="display:flex; justify-content:center; align-items:center; gap:20px; margin-top:20px;">
+    <img src="3.png" style="width:48%; height:280px; object-fit:contain;">
+</div>
 ---
 
 ### Sistema web de gestión de proyectos empresariales
