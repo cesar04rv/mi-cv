@@ -58,6 +58,7 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 <div style="display:flex; justify-content:center; align-items:center; gap:20px; margin-top:20px;">
     <img src="1.JPEG" style="width:48%; height:280px; object-fit:contain;">
     <img src="2.JPEG" style="width:48%; height:280px; object-fit:contain;">
+    <img src="4.JPEG" style="width:48%; height:280px; object-fit:contain;"> 
 </div>
 ---
 
