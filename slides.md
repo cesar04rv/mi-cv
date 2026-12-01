@@ -27,15 +27,9 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 ---
 
 ## Conocimientos técnicos
-- **Lenguajes de programación:** Java, Kotlin, Python, PHP y SQL.
-- **Desarrollo web:** HTML, CSS, JavaScript, TypeScript, Angular y Wordpress.
-- **Bases de datos y servicios:** MySQL y Firebase (Firestore).
-- **Servidores web:** Apache y Nginx.
-- **Sistemas y scripting:** Linux, Ubuntu Server y Bash scripting.
-- **Virtualización y contenedores:** VirtualBox y Docker.
-- **Cloud:** Amazon Web Services (AWS).
-- **Redes:** Cableado estructurado, crimpado, montaje de armarios de comunicaciones y configuración de equipos.
 
+https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Dark.svg
+https://github.com/tandpfun/skill-icons/blob/main/icons/HTML.svg
 ---
 
 ## Proyectos personales
