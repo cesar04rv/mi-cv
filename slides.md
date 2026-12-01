@@ -27,7 +27,7 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 
 ## Conocimientos técnicos
 ### Lenguajes
-<img src="https://skillicons.dev/icons?i=java,kotlin,python,php,mysql" style="height:65px;">
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,php" style="height:65px;">
 
 ### Desarrollo web
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,wordpress" style="height:65px;">
