@@ -1,12 +1,18 @@
 # César Rodríguez
 **Desarrollador de aplicaciones | Técnico en formación en sistemas informáticos**
 
+---
+
 ## Perfil profesional
 Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases de datos, así como experiencia práctica en montaje de equipos e infraestructura de comunicaciones. 
+
+---
 
 ## Formación
 - **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)** — Titulado.
 - **CFGS Administración de Sistemas Informáticos en Red (ASIR)** — Actualmente cursando 1.º.
+
+---
 
 ## Experiencia práctica
 
@@ -15,6 +21,9 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - Crimpado y preparación de cables de red.
 - Montaje y organización de armarios de comunicaciones.
 - Montaje, conexión y configuración de equipos informáticos.
+
+
+---
 
 ## Conocimientos técnicos
 - **Lenguajes de programación:** Java, Kotlin, Python, PHP y SQL.
@@ -26,6 +35,8 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - **Cloud:** Amazon Web Services (AWS).
 - **Redes:** Cableado estructurado, crimpado, montaje de armarios de comunicaciones y configuración de equipos.
 
+---
+
 ## Proyectos personales
 
 ### Alacartabar — Aplicación de gestión para restaurantes
@@ -34,11 +45,15 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - Gestión de pedidos, mesas y productos mediante una interfaz intuitiva.
 - Desarrollo de una carta digital accesible mediante código QR.
 
+---
+
 ### Sistema web de gestión de proyectos empresariales
 - Desarrollo de una aplicación web para centralizar la información de los proyectos de una empresa.
 - Implementación de una API REST con operaciones CRUD para gestionar los datos.
 - Consulta y administración de información como nombres de proyectos, ubicaciones y credenciales de acceso.
 - Configuración y despliegue del entorno local utilizando XAMPP, Apache y MySQL.
+
+---
 
 ## Competencias personales (Soft Skills)
 - Capacidad de aprendizaje y adaptación.
