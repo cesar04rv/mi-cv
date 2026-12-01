@@ -10,6 +10,7 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 
 ## Formación
 - **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)** — Titulado.
+- **CFGM Sistemas MicroInformáticos y Redes** — Titulado.
 - **CFGS Administración de Sistemas Informáticos en Red (ASIR)** — Actualmente cursando 1.º.
 
 ---
