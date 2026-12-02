@@ -9,9 +9,9 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 ---
 
 ## Formación
-- **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM) 2025** — Titulado.
-- **CFGM Sistemas MicroInformáticos y Redes 2022** — Titulado.
-- **CFGS Administración de Sistemas Informáticos en Red (ASIR)** — Actualmente cursando 1.º.
+- **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM) 2025 IES La Senia** — Titulado.
+- **CFGM Sistemas MicroInformáticos y Redes 2022 IES La Senia** — Titulado.
+- **CFGS Administración de Sistemas Informáticos en Red (ASIR) IES La Senia** — Actualmente cursando 1.º.
 
 ---
 
