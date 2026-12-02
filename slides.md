@@ -9,8 +9,8 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 ---
 
 ## Formación
-- **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)** — Titulado.
-- **CFGM Sistemas MicroInformáticos y Redes** — Titulado.
+- **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM) 2025** — Titulado.
+- **CFGM Sistemas MicroInformáticos y Redes 2022** — Titulado.
 - **CFGS Administración de Sistemas Informáticos en Red (ASIR)** — Actualmente cursando 1.º.
 
 ---
@@ -23,6 +23,9 @@ Cuento con conocimientos en desarrollo de aplicaciones, virtualización y bases 
 - Montaje y organización de armarios de comunicaciones.
 - Montaje, conexión y configuración de equipos informáticos.
 
+---
+
+Trabajo 6 meses como reponedor en Carrefour 2024
 ---
 
 ## Conocimientos técnicos
