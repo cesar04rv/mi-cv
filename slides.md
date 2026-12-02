@@ -82,6 +82,13 @@ Trabajo 6 meses como reponedor en Carrefour 2024
 
 ---
 
+### Idiomas
+
+Español: Nativo
+Inglés: Nivel alto
+
+---
+
 ## Competencias personales (Soft Skills)
 - Capacidad de aprendizaje y adaptación.
 - Resolución de problemas.
