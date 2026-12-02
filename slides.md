@@ -35,7 +35,7 @@ Trabajo 6 meses como reponedor en Carrefour 2024
 ### Desarrollo web
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,wordpress" style="height:65px;">
 
-### Bases de datos y servicios
+### Bases de datos
 <img src="https://skillicons.dev/icons?i=mysql,firebase" style="height:65px;">
 
 ---
