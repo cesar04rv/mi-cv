@@ -1,4 +1,4 @@
--# César Rodríguez
+# César Rodríguez
 **Desarrollador de aplicaciones | Técnico en formación en sistemas informáticos**
 
 ---
