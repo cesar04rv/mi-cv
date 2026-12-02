@@ -1,4 +1,4 @@
-# César Rodríguez
+-# César Rodríguez
 **Desarrollador de aplicaciones | Técnico en formación en sistemas informáticos**
 
 ---
@@ -84,8 +84,8 @@ Trabajo 6 meses como reponedor en Carrefour 2024
 
 ### Idiomas
 
-Español: Nativo
-Inglés: Nivel alto
+- Español: Nativo
+- Inglés: Nivel alto
 
 ---
 
